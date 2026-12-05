@@ -29,7 +29,7 @@ b{color:#e8620f}
 </div>
 <script>
 var p=new URLSearchParams(location.search),k=p.get('k')||'';
-var APP='https://script.google.com/macros/s/AKfycbycj_lce7kOtHGEyjJaIuu6X7RNOWMd_OijRD-1XVPNbOjUXD2jTdCN73P7mUjFd5U/exec'+(k?'?k='+encodeURIComponent(k):'');
+var APP='https://script.google.com/macros/s/AKfycbycj_lce7kOtHGEyjJaIuu6X7RNOWMd_OijRD-1XVPNbOjUXD2jTdCN73P7mUjFd5U/exec'+'?'+(k?'k='+encodeURIComponent(k)+'&':'')+'tb=1';
 document.getElementById('mo').href=APP;
 if(p.get('mo')==='1'){location.replace(APP);}
 else{try{history.replaceState(null,'',location.pathname+'?'+(k?'k='+encodeURIComponent(k)+'&':'')+'mo=1');}catch(e){}}
